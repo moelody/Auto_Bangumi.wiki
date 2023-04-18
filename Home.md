@@ -4,12 +4,12 @@
 ```
 Bangumi
 ├── bangumi_A_title
-│   ├── [Season 1][等一些其他番剧信息]
+│   ├── [Season 1][等一些其他番剧信息] # 示例 [Season 1][Lilith-Raws]Oshi no Ko[1080p][Baha][CHT]
 │   │   ├── A S01E01.mp4
 │   │   ├── A S01E02.mp4
 │   │   ├── A S01E03.mp4
 │   │   └── A S01E04.mp4
-│   └── [Season 1][等一些其他番剧信息]
+│   └── [Season 1][等一些其他番剧信息] # 示例 [Season 1][豌豆字幕组&风之圣殿字幕组&LoliHouse]Kimetsu no Yaiba[1080p][WebRip][简繁外挂字幕]
 │       ├── A S02E01.mp4
 │       ├── A S02E02.mp4
 │       ├── A S02E03.mp4
